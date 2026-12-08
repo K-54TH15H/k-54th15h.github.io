@@ -1,0 +1,67 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Sathish K'
+
+# set theme
+theme = 'vellum'
+
+# landing page profile
+[params.profile]
+    title = 'Sathish K'
+    subtitle = 'Developer'
+    about = 'Student with a passion for innovation.'
+
+    [[params.socialIcons]]
+    name = 'github'
+    url = 'https://www.github.com/k-54th15h'
+    
+    [[params.socialIcons]]
+    name = 'email'
+    url = 'mailto:sathish061006@gmail.com'
+
+    [[params.profile.fields]]
+        label = 'Location'
+        value = 'Kanchipuram, Tamil Nadu'
+    
+    [[params.profile.fields]]
+        label = 'Education'
+        value = 'Indian Institute of Technology, Palakkad'
+
+    [[params.profile.fields]]
+        label = 'Degree'
+        value = 'B.Tech. Computer Science and Engineering'
+    
+    [[params.profile.buttons]]
+        name = 'Posts'
+        url = 'posts'
+
+    [[params.profile.skills]]
+        name = 'Languages'
+        items = ['C', 'C++', 'Python', 'CUDA']
+    
+    [[params.profile.record]]
+        period = '2024-present'
+        role = 'UG Student'
+        org = 'Indian Institute of Technology Palakkad'
+        note = 'CGPA - 9.38'
+    
+    [[params.profile.record]]
+        period = '2023-2024'
+        role = 'Student'
+        org = 'Maharishi International Residential School, Sriperumbudur'
+        note = 'Class XII - 95.2% | JEE Mains - 99.16% | JEE Advanced - 9252 AIR'
+    
+    [[params.profile.record]]
+        period = '2021-2022'
+        role = 'Student'
+        org = 'MLM Mamallan Higher Secondary School, Kanchipuram'
+        note = 'Class X - 96.6%'
+
+    [[params.profile.contact]]
+        label = 'Email'
+        value = '[sathish061006@gmail.com](mailto:sathish061006@gmail.com)'
+    
+    [[params.profile.contact]]
+        label = 'Mobile'
+        value = '+91 8248924647'
+
